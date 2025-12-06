@@ -1,0 +1,212 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom Component Classes */
+@layer components {
+  /* Layout Components */
+  .page-container {
+    @apply min-h-screen bg-white dark:bg-neutral-800 font-sans transition-colors duration-200;
+    font-family: 'Roboto Flex', system-ui, sans-serif;
+  }
+  
+  .section-container {
+    @apply max-w-6xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  .section-container-header {
+    @apply  mx-auto px-4 sm:px-6 lg:px-8 lg:mx-10;
+  }
+
+  .section-container-form {
+    @apply max-w-4xl mx-auto px-2 sm:px-6 lg:px-8;
+  }
+  
+  .content-container {
+    @apply max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center;
+  }
+
+  /* Header Components */
+  .app-header {
+    @apply bg-white dark:bg-neutral-800 border-b border-gray-100 dark:border-neutral-600 transition-colors duration-200;
+  }
+  
+  .logo-text {
+    @apply text-2xl font-bold text-gray-900 dark:text-white;
+  }
+
+  /* Button Components */
+  .btn-primary {
+    @apply bg-orange-500 hover:bg-orange-600 dark:bg-orange-600 dark:hover:bg-orange-700 text-white font-medium py-2 px-6 rounded-full transition-colors;
+  }
+  
+  .btn-primary-lg {
+    @apply bg-orange-500 hover:bg-orange-600 dark:bg-orange-600 dark:hover:bg-orange-700 text-white font-medium py-3 px-8 rounded-full text-lg transition-colors;
+  }
+
+  .btn-secondary {
+    @apply bg-gray-100 hover:bg-gray-200 dark:bg-neutral-700 dark:hover:bg-neutral-600 text-gray-900 dark:text-white font-medium py-2 px-6 rounded-full transition-colors;
+  }
+
+  .btn-secondary-lg {
+    @apply bg-gray-100 hover:bg-gray-200 dark:bg-neutral-700 dark:hover:bg-neutral-600 text-gray-900 dark:text-white font-medium py-3 px-8 rounded-full text-lg transition-colors;
+  }
+
+  .btn-add {
+    @apply flex items-center space-x-2 bg-orange-100 hover:bg-orange-200 dark:bg-orange-900 dark:hover:bg-orange-800 text-orange-600 dark:text-orange-300 font-medium py-2 px-2 rounded-lg text-sm transition-colors;
+  }
+
+  .btn-remove {
+    @apply text-red-600 hover:text-red-700 dark:text-red-400 dark:hover:text-red-300 p-1 rounded transition-colors;
+  }
+
+  .btn-clear {
+    @apply bg-red-100 hover:bg-red-200 dark:bg-red-900 dark:hover:bg-red-800 text-red-600 dark:text-red-300 font-medium py-2 px-4 rounded-lg text-sm transition-colors;
+  }
+
+  .btn-reorder {
+    @apply text-gray-600 hover:text-gray-700 dark:text-gray-400 dark:hover:text-gray-300 p-1 rounded transition-colors;
+  }
+
+  /* Typography Components */
+  .hero-title {
+    @apply text-4xl lg:text-6xl font-bold mb-8 leading-tight bg-gradient-to-tr from-orange-200 via-orange-500 to-orange-700 text-transparent bg-clip-text;
+  }
+  
+  .section-title {
+    @apply text-2xl lg:text-2xl font-bold text-gray-900 dark:text-white mb-4;
+  }
+  
+  .feature-title {
+    @apply text-2xl lg:text-3xl font-bold text-gray-900 dark:text-white mb-4;
+  }
+  
+  .feature-description {
+    @apply text-gray-600 dark:text-gray-300 text-xl font-normal leading-relaxed;
+  }
+  
+  .section-description {
+    @apply text-xl text-gray-600 dark:text-gray-300 mb-10;
+  }
+
+  /* Section Components */
+  .hero-section {
+    @apply bg-white dark:bg-neutral-800 py-20 lg:py-24 transition-colors duration-200;
+  }
+  
+  .features-section {
+    @apply bg-white dark:bg-neutral-800 py-20 lg:py-24 transition-colors duration-200;
+  }
+  
+  .cta-section {
+    @apply bg-white dark:bg-neutral-800 py-20 transition-colors duration-200;
+  }
+
+  /* Feature Grid Components */
+  .feature-grid {
+    @apply grid grid-cols-1 lg:grid-cols-2 gap-12 items-center;
+  }
+  
+  .feature-text {
+    @apply text-left;
+  }
+  
+  .feature-image-container {
+    @apply flex justify-center lg:justify-end;
+  }
+  
+  .feature-image-container-left {
+    @apply flex justify-center lg:justify-start order-2 lg:order-1;
+  }
+  
+  .feature-image-placeholder {
+    @apply w-full aspect-square bg-gray-200 dark:bg-neutral-600 rounded-lg flex items-center justify-center transition-colors duration-200;
+  }
+
+  /* Footer Components */
+  .app-footer {
+    @apply bg-gray-900 dark:bg-neutral-900 text-white py-12 transition-colors duration-200;
+  }
+  
+  .footer-grid {
+    @apply grid grid-cols-1 md:grid-cols-4 gap-8;
+  }
+  
+  .footer-heading {
+    @apply font-semibold mb-4;
+  }
+  
+  .footer-link {
+    @apply text-gray-300 hover:text-white transition-colors;
+  }
+
+  /* Dark mode toggle button */
+  .dark-mode-toggle {
+    @apply p-2 rounded-lg bg-gray-100 dark:bg-neutral-700 text-gray-600 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-neutral-600 transition-colors;
+  }
+
+  /* CV Creator Components */
+  .cv-creator-main {
+    @apply bg-gray-50 dark:bg-neutral-900 min-h-screen transition-colors duration-200;
+  }
+
+  .cv-creator-title {
+    @apply text-3xl lg:text-4xl font-bold text-orange-500 dark:text-white mb-4 text-center;
+  }
+
+  .cv-creator-subtitle {
+    @apply text-lg text-gray-600 dark:text-gray-300 mb-8 text-center;
+  }
+
+  .cv-form {
+    @apply space-y-8;
+  }
+
+  .form-section {
+    @apply bg-white dark:bg-neutral-800 rounded-lg p-6 shadow-sm border border-gray-200 dark:border-neutral-700 transition-colors duration-200;
+  }
+
+  .btn-sample {
+    @apply bg-orange-500 hover:bg-orange-600 dark:bg-orange-600 dark:hover:bg-orange-700 text-white font-medium py-2 px-6 rounded-full transition-colors;
+  }
+
+  .section-header {
+    @apply flex justify-between items-center mb-6;
+  }
+
+  .section-header .section-title {
+    @apply mb-0;
+  }
+
+  .form-grid {
+    @apply grid grid-cols-1 md:grid-cols-2 gap-4;
+  }
+
+  .form-group {
+    @apply space-y-2;
+  }
+
+  .form-label {
+    @apply block text-sm font-medium text-gray-700 dark:text-gray-300;
+  }
+
+  .form-input {
+    @apply w-full px-3 py-2 border border-gray-300 dark:border-neutral-600 rounded-md shadow-sm bg-white dark:bg-neutral-700 text-gray-900 dark:text-white placeholder-gray-500 dark:placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-orange-500 transition-colors;
+  }
+
+  .form-textarea {
+    @apply w-full px-3 py-2 border border-gray-300 dark:border-neutral-600 rounded-md shadow-sm bg-white dark:bg-neutral-700 text-gray-900 dark:text-white placeholder-gray-500 dark:placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-orange-500 resize-y transition-colors;
+  }
+
+  .form-card {
+    @apply bg-gray-50 dark:bg-neutral-700 rounded-lg p-6 space-y-4 mb-4 transition-colors duration-200 border border-gray-200 dark:border-neutral-600;
+  }
+
+  .card-header {
+    @apply flex justify-between items-center mb-4;
+  }
+
+  .card-title {
+    @apply text-lg font-semibold text-gray-900 dark:text-white;
+  }
+}

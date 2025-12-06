@@ -1,0 +1,20 @@
+Welcome to <%= @app_name %>!
+
+Hello <%= @resource.first_name || @resource.email %>,
+
+Thank you for signing up for <%= @app_name %>! To complete your registration and start creating professional CVs, please confirm your email address by visiting this link:
+
+<%= @app_url %>/users/confirmation?confirmation_token=<%= @token %>
+
+Once confirmed, you'll be able to:
+• Create professional CVs with our intuitive builder
+• Save and manage multiple CV versions
+• Access your CVs from anywhere
+
+This confirmation link will expire in 24 hours for security reasons.
+
+If you didn't create an account with <%= @app_name %>, please ignore this email.
+
+Best regards,
+The <%= @app_name %> Team
+

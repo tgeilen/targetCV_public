@@ -1,0 +1,17 @@
+<div 
+  id="cv-creator-with-preview"
+  data-cv-id="<%= @cv_id %>"
+  data-show-sample="<%= @show_sample %>"
+  data-wizard-mode="<%= @wizard_mode %>"
+  data-mode="<%= @mode %>"
+></div>
+
+<script>
+  // Pass data to Vue component
+  window.cvCreatorConfig = {
+    cvId: <%= raw(@cv_id.present? ? @cv_id.to_json : 'null') %>,
+    showSample: <%= raw(@show_sample.to_json) %>,
+    wizardMode: <%= raw(@wizard_mode.to_json) %>,
+    mode: <%= raw(@mode.to_json) %>
+  };
+</script>

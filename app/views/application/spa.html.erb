@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="csrf-token" content="<%= form_authenticity_token %>">
+  <title>cv-tool.com - CV Builder for MBB, IB & PE</title>
+  <meta name="description" content="Create professional CVs optimized for consulting, investment banking, and private equity roles">
+  
+  <!-- Favicon and icons -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" href="/favicon-96x96.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  
+  <!-- Vite assets -->
+  <%= vite_client_tag %>
+  <%= vite_javascript_tag 'entrypoints/spa.js' %>
+</head>
+<body>
+  <div id="app"></div>
+</body>
+</html>

@@ -1,0 +1,357 @@
+/* Simplified PDF-compatible styles */
+.cv-preview {
+  font-family: 'Georgia', serif; 
+  max-width: 8.5in; 
+  margin: 0 auto; 
+  padding: 0.1in; 
+  background: white; 
+  color: black; 
+  line-height: 1.2;
+  font-size: 11pt;
+}
+
+/* Enhanced paginated preview styles */
+.cv-preview--paginated {
+  max-width: 210mm; /* A4 width */
+  min-height: 297mm; /* A4 height */
+  margin: 0 auto;
+  background: white;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  position: relative;
+  padding: 10mm; /* Same as PDF margins */
+  box-sizing: border-box;
+}
+
+/* Page container for multi-page layouts */
+.cv-page {
+  width: 210mm;
+  min-height: 297mm;
+  background: white;
+  margin: 0 auto 20px auto;
+  padding: 10mm;
+  box-sizing: border-box;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  position: relative;
+  page-break-after: always;
+}
+
+.cv-page:last-child {
+  margin-bottom: 0;
+}
+
+/* Page break indicators */
+.page-break-indicator {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #ff6b6b, transparent);
+  z-index: 10;
+  pointer-events: none;
+}
+
+.page-break-indicator::before {
+  content: 'Page Break';
+  position: absolute;
+  right: 10px;
+  top: -20px;
+  background: #ff6b6b;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 3px;
+  font-size: 10px;
+  font-weight: bold;
+}
+
+/* Page numbers */
+.page-number {
+  position: absolute;
+  bottom: 5mm;
+  right: 10mm;
+  font-size: 9pt;
+  color: #666;
+  font-family: 'Georgia', serif;
+}
+
+/* Section headers without border - we'll use separate HR elements */
+.section-header-preview {
+  font-size: 24px; 
+  font-weight: normal; 
+  letter-spacing: 0.5px; 
+  margin: 0 0 0 0; 
+  padding-bottom: 6px;
+  page-break-after: avoid;
+}
+
+/* Horizontal divider line styling */
+.section-divider-preview {
+  border: none;
+  height: 1px;
+  background-color: black;
+  margin: 4px 0 0 0;
+  page-break-after: avoid;
+}
+
+/* Section containers */
+.section-container-preview {
+  margin-bottom: 20px;
+}
+
+/* Entry containers */
+.entry-container {
+  margin: 0px 8px 8px 8px;
+  page-break-inside: avoid;
+}
+
+/* Header styling */
+.cv-header {
+  text-align: center; 
+  margin-bottom: 24px;
+  page-break-after: avoid;
+}
+
+.cv-name {
+  font-size: 28px; 
+  font-weight: bold; 
+  margin: 0; 
+  text-transform: uppercase; 
+  letter-spacing: 1px;
+}
+
+.cv-contact {
+  font-size: 11pt; 
+  margin-top: 6px;
+}
+
+/* Table styling - simplified */
+.info-table {
+  width: 100%; 
+  margin: 0; 
+  border-collapse: collapse;
+  page-break-inside: avoid;
+}
+
+.info-table td {
+  padding: 0; 
+  vertical-align: top;
+}
+
+/* Table cell styling - consistent between live and PDF preview */
+.table-cell-title {
+  text-align: left; 
+  font-weight: bold; 
+  font-size: 12pt; 
+  width: 70%; 
+  font-family: 'Georgia', serif; 
+  padding-bottom: 2px;
+}
+
+.table-cell-date {
+  text-align: right; 
+  font-size: 11pt; 
+  width: 30%;
+}
+
+.table-cell-subtitle {
+  text-align: left; 
+  font-style: italic; 
+  font-size: 11pt;
+}
+
+.table-cell-location {
+  text-align: right; 
+  font-style: italic; 
+  font-size: 11pt;
+}
+
+/* Bullet points - back to simple approach */
+.bullet-list {
+  margin: 0px 0 0 0.15in; 
+  padding: 0; 
+  list-style: none;
+}
+
+.bullet-item {
+  margin: 2px 0; 
+  padding: 0; 
+  font-size: 10pt; 
+  page-break-inside: avoid;
+  text-indent: -0.25in;
+  padding-left: 0.25in;
+}
+
+.bullet-item:before {
+  content: '•';
+  margin-right: 0.05in;
+}
+
+/* Enhanced section styling for pagination */
+.section-container-preview--paginated {
+  margin-bottom: 15px;
+  break-inside: avoid;
+}
+
+/* Prevent awkward breaks */
+.entry-container--paginated {
+  margin: 0px 8px 8px 8px;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+/* Headers should stay with content */
+.section-header--paginated {
+  font-size: 24px; 
+  font-weight: normal; 
+  letter-spacing: 0.5px; 
+  margin: 0 0 6px 0; 
+  padding-bottom: 6px;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
+.section-divider--paginated {
+  border: none;
+  height: 1px;
+  background-color: black;
+  margin: 4px 0 8px 0;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
+/* CV header for paginated view */
+.cv-header--paginated {
+  text-align: center; 
+  margin-bottom: 20px;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
+/* Ensure bullet lists don't break awkwardly */
+.bullet-list--paginated {
+  margin: 0px 0 0 0.15in; 
+  padding: 0; 
+  list-style: none;
+  break-inside: avoid;
+}
+
+.bullet-item--paginated {
+  margin: 2px 0; 
+  padding: 0; 
+  font-size: 10pt; 
+  break-inside: avoid;
+  page-break-inside: avoid;
+  text-indent: -0.25in;
+  padding-left: 0.25in;
+}
+
+.bullet-item--paginated:before {
+  content: '•';
+  margin-right: 0.05in;
+}
+
+/* Skills section styling */
+.skills-content {
+  font-size: 11pt; 
+  line-height: 1.3;
+}
+
+.skills-category {
+  font-weight: bold;
+}
+
+
+
+.preview-mode-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #495057;
+}
+
+.toggle-switch {
+  position: relative;
+  display: inline-block;
+  width: 48px;
+  height: 24px;
+}
+
+.toggle-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.toggle-slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  transition: .4s;
+  border-radius: 24px;
+}
+
+.toggle-slider:before {
+  position: absolute;
+  content: "";
+  height: 18px;
+  width: 18px;
+  left: 3px;
+  bottom: 3px;
+  background-color: white;
+  transition: .4s;
+  border-radius: 50%;
+}
+
+input:checked + .toggle-slider {
+  background-color: #2196F3;
+}
+
+input:checked + .toggle-slider:before {
+  transform: translateX(24px);
+}
+
+.preview-mode-description {
+  font-size: 12px;
+  color: #6c757d;
+  text-align: center;
+  margin-top: 8px;
+}
+
+/* Page overflow warnings */
+.page-overflow-warning {
+  position: absolute;
+  top: 50%;
+  right: -40px;
+  transform: translateY(-50%);
+  background: #ff6b6b;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: bold;
+  white-space: nowrap;
+  z-index: 20;
+}
+
+.page-overflow-warning::before {
+  content: '';
+  position: absolute;
+  left: -4px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: 4px solid transparent;
+  border-right-color: #ff6b6b;
+}
+
+/* Print-specific rules */
+@media print {
+  .cv-preview {
+    padding: 0.5in;
+  }
+  
+  .entry-container {
+    page-break-inside: avoid;
+  }
+}
