@@ -34,7 +34,7 @@ gem "azure-storage-blob", "~> 2.0"
 gem "prawn", "~> 2.4"           # PDF creation and manipulation
 gem "pdf-reader", "~> 2.11"     # PDF reading and analysis
 gem "combine_pdf", "~> 1.0"     # PDF merging and combining
-gem "mini_magick", "~> 4.11"    # Image processing (for image-to-PDF conversion)
+gem "mini_magick", "~> 5.3"     # Image processing (for image-to-PDF conversion)
 
 # Windows does not include zoneinfo files, so bundle the tzinfo-data gem
 gem "tzinfo-data", platforms: %i[ windows jruby ]
